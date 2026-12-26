@@ -30,13 +30,12 @@ Git | GitHub | VS Code
 Python for AI | Machine Learning Fundamentals | LLMs (Learning)
 
 ## Featured Projects
-
-- **Real-Time AI Interview Coach** – AI-based interview practice application using React, FastAPI, WebRTC and Realtime API.
-- **SmartStreet AI** – AI-based street traffic prediction project.
-- **NetGuardian** – Smart Network Anomaly Detector using Python and psutil.
-- **ShipTrack Sentinel** – College project focused on secure shipment tracking.
-- **Thermé** – Temperature Converter Web Application.
-- **Deutsch Quest** – Language learning application.
+-TLS Handshake Engine – A project exploring the TLS handshake process and secure communication concepts.
+-Disk Scheduling Simulator – Simulates disk scheduling algorithms to demonstrate operating system concepts.
+-Temperature Converter – A web application for converting temperatures between different units.
+-Off-Campus Landing Page – A frontend web development project focused on creating an off-campus landing page.
+-Portfolio Website – A personal portfolio website showcasing my projects and development skills.
+-LeetCode Submissions – A collection of coding practice solutions focused on problem-solving and programming fundamentals.
 
 ## Currently Learning
 
